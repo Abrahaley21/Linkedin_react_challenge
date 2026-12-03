@@ -1,0 +1,35 @@
+.members-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+}
+
+.members-table th,
+.members-table td {
+  border: 1px solid #ddd;
+  padding: 12px 16px;
+  text-align: left;
+}
+
+.members-table th {
+  background-color: #0a66c2;
+  color: white;
+}
+
+.members-table tr:nth-child(even) {
+  background-color: #f5f5f5;
+}
+
+.members-table button {
+  background-color: #0a66c2;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.members-table button:hover {
+  background-color: #004182;
+}
